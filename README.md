@@ -1,5 +1,5 @@
 > [!WARNING]
-> Rive no longer supports or maintains this runtime. It gets no fixes or support, and there is no guarantee it can read files made with current versions of the Rive editor. The repository stays public for reference. It depends on [rive-rs](https://github.com/rive-app/rive-rs), which is also no longer maintained.
+> Rive no longer supports or maintains this runtime. It gets no fixes or support, and there is no guarantee it can read files made with current versions of the Rive editor. Rive does not review issues or pull requests. The repository stays public for reference. It depends on [rive-rs](https://github.com/rive-app/rive-rs), which is also no longer maintained.
 >
 > For a supported runtime, see [Rive's runtimes](https://rive.app/docs/runtimes/getting-started).
 
@@ -57,7 +57,7 @@ There are a number of demos/games in the examples folder that showcase various R
 To build against a local copy of the [Rive Rust runtime](https://github.com/rive-app/rive-rs), point the dependency at its path:
 
 ```TOML
-rive-rs = { path = "/local/path/to/rive-rs", features = [
+rive-rs = { path = "/local/path/to/rive-rs/rive-rs", features = [
     "vello",
 ] }
 ```
@@ -68,8 +68,8 @@ For even more examples and resources on using Rive at runtime or in other tools,
 
 ## Known Issues
 
-The existing [Vello](https://github.com/linebender/vello) render back-end may lead to some inconsistencies in comparison to the original design:
+The [Vello](https://github.com/linebender/vello) render back-end may lead to some inconsistencies in comparison to the original design:
 
 - Image meshes: They can exhibit small inconsistencies at triangle borders, there can be gaps between triangles, transparent meshes will overdraw at triangle borders.
-- Very high number of clips: Vello is currently rendering very high numbers of clips incorrectly.
+- Very high number of clips: Vello renders very high numbers of clips incorrectly.
 - All strokes will have round joins and caps.
