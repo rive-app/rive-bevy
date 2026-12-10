@@ -4,7 +4,6 @@
 > For a supported runtime, see [Rive's runtimes](https://rive.app/docs/runtimes/getting-started).
 
 ![CI Rive Rust](https://github.com/rive-app/rive-rs/actions/workflows/ci.yml/badge.svg)
-![Discord badge](https://img.shields.io/discord/532365473602600965)
 ![Twitter handle](https://img.shields.io/twitter/follow/rive_app.svg?style=social&label=Follow)
 
 # rive-bevy
