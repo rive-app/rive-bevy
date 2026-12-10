@@ -54,14 +54,6 @@ cargo run --example ui-on-cube
 
 There are a number of demos/games in the examples folder that showcase various Rive features.
 
-To build against a local copy of the [Rive Rust runtime](https://github.com/rive-app/rive-rs), point the dependency at its path:
-
-```TOML
-rive-rs = { path = "/local/path/to/rive-rs/rive-rs", features = [
-    "vello",
-] }
-```
-
 ### Awesome Rive
 
 For even more examples and resources on using Rive at runtime or in other tools, checkout the [awesome-rive](https://github.com/rive-app/awesome-rive) repo.
@@ -71,5 +63,5 @@ For even more examples and resources on using Rive at runtime or in other tools,
 The [Vello](https://github.com/linebender/vello) render back-end may lead to some inconsistencies in comparison to the original design:
 
 - Image meshes: They can exhibit small inconsistencies at triangle borders, there can be gaps between triangles, transparent meshes will overdraw at triangle borders.
-- Very high number of clips: Vello renders very high numbers of clips incorrectly.
+- Very high number of clips: The pinned Vello revision renders very high numbers of clips incorrectly.
 - All strokes will have round joins and caps.
